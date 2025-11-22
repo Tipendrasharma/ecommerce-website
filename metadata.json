@@ -1,0 +1,7 @@
+{
+  "name": "NexMart - Next Gen AI Ecommerce",
+  "description": "A premium e-commerce experience featuring AI-powered recommendations, voice search, and comprehensive admin tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
